@@ -1,0 +1,17 @@
+Prompts used for the Gemini test images, one per image.
+
+01.png: Realistic photo of a bus shelter in light rain: two people half hidden behind the advertising panel, a parked hatchback partly blocked by the shelter post, a round clock on the shelter roof with one edge cut off by a lamp post.
+02.png: Realistic photo of a crowded farmers' market: shoppers partly hidden behind stalls of vegetables, folding chairs tucked under the stalls, a delivery van mostly hidden behind a canopy, a clock on the market hall above.
+03.png: Realistic photo of a school canteen from the serving counter: pupils seated behind stacked trays, chairs half pushed under the tables, a wall clock partly covered by a hanging paper banner with no writing.
+04.png: Realistic photo of a narrow street with cars parked bumper to bumper, so each car hides part of the next, a cyclist passing behind them, a clock on a shop front at the end of the street.
+05.png: Realistic photo through a half-open venetian blind into an office: horizontal slats cut across two people at desks, their swivel chairs and a wall clock.
+06.png: Watercolour painting of a garden party seen through a hedge gap: guests on wicker chairs partly hidden by leaves, an old car behind a picket fence, a clock on the summer house.
+07.png: Flat vector cartoon of a theatre foyer: a pillar in front of a waiting couple, a chair behind a coat rack, a large clock half behind a hanging curtain.
+08.png: Realistic photo of a car wash queue where a hanging rubber curtain covers half of the first car, a worker behind it, a plastic chair and a wall clock by the till.
+09.png: Realistic photo of a person holding a large cardboard box in front of their face and chest while walking past a parked car and a street clock.
+10.png: Charcoal drawing of a railway platform at dusk: passengers half hidden by steam, a bench of chairs behind a luggage trolley, a car in the station yard, a hanging platform clock partly behind a sign board with no letters.
+
+What the images show where they differ from the prompt.
+
+01.png: the clock on the shelter roof is fully visible; no lamp post cuts off its edge. The hatchback is partly blocked by a separate post on the kerb rather than by the shelter post.
+03.png: the pupils sit on benches fixed to the tables, so there are no chairs pushed under the tables. The paper banner hangs beside the wall clock and does not cover it.

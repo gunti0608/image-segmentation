@@ -1,0 +1,12 @@
+Gemini test images: file, pixel size, md5 of the saved PNG.
+
+01.png: 2752 by 1536, md5 9ebda73b0a219e2c350969fbbfb178b9
+02.png: 2752 by 1536, md5 1ad6b2c5c2b502f57690ad6069b006ac
+03.png: 2752 by 1536, md5 b76b5ab32a99f0e79acbddbf416f76ca
+04.png: 2752 by 1536, md5 dfacb553460ae2b9f817b73ccae6ba86
+05.png: 2752 by 1536, md5 25d9eae333da78ef961bef0de46b195a
+06.png: 2752 by 1536, md5 139aa0ab5c46e15c1c165bd762e2df91
+07.png: 2752 by 1536, md5 10cca27df0f4ab11566769a5ed562da1
+08.png: 2752 by 1536, md5 9855f72a0420d9f9d1a1d35a07ed82bf
+09.png: 2752 by 1536, md5 3d5f1585d44657b79a684dd9528d3098
+10.png: 2752 by 1536, md5 3d190cc7222d6946858ae6c07fbba801
